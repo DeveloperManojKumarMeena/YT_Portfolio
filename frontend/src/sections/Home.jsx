@@ -84,7 +84,7 @@ const Home = () => {
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1 }}>Hello, I'm <br />
-              <span className='text-white font-bold text-5xl sm:text-6xl md:text-7xl lg:whitespace-nowrap'>Manoj Kumar</span>
+              <span className='text-white font-bold text-5xl sm:text-6xl md:text-7xl lg:whitespace-nowrap'>Manoj Kumar Meena</span>
             </motion.h1>
 
 
@@ -104,7 +104,10 @@ const Home = () => {
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1.4, delay: 0.2 }}>
-              I'm a passionate web developer specializing in creating dynamic and beautiful web applications. With a strong foundation in both frontend and backend technologies, I strive to build seamless user experiences and efficient solutions.
+              I'm Manoj Kumar Meena, also known as
+              DeveloperManojKumarMeena, a Full Stack Developer
+              passionate about building scalable web applications
+              using the MERN Stack, Microservices and AI.
             </motion.p>
             <motion.div className='mt-10 flex flex-wrap gap-6 items-center justify-center lg:justify-start'
               initial={{ opacity: 0, }}

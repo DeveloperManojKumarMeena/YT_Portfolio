@@ -43,7 +43,7 @@ const About = () => {
           <div className='flex-1 flex flex-col justify-center text-center md:text-left'>
             <h2 className='text-4xl sm:text-5xl font-extrabold tracking-tight bg-clip-text text-transparent 
            bg-gradient-to-r from-[#1cd8d2] via-[#00bf8f] to-[#1cd8d2] '>
-              Manoj Kumar
+              Manoj Kumar Meena
             </h2>
             <p className='mt-2 text-lg sm:textxl text-white/90 font-semibold'>
               MERN Full Stack Developer
